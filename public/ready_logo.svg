@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ready app icon">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#49F37A"/>
+      <stop offset="100%" stop-color="#14C85C"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-opacity="0.18" flood-color="#000"/>
+    </filter>
+  </defs>
+
+  <!-- Background rounded square -->
+  <rect x="96" y="96" width="832" height="832" rx="180" ry="180" fill="#0F1820" filter="url(#softShadow)"/>
+
+  <!-- Letter R (as text for simplicity) -->
+  <g transform="translate(0, 0)">
+    <text x="380" y="560" text-anchor="middle"
+          font-family="Inter, Poppins, 'Segoe UI', Arial, Helvetica, sans-serif"
+          font-size="480" font-weight="900" fill="url(#g)"
+          transform="translate(132,0)">
+      R
+    </text>
+  </g>
+
+  <!-- Upward arrow sweeping across the R -->
+  <g transform="translate(0,0)">
+    <!-- Arrow shaft -->
+    <path d="M 290 600
+             C 360 520, 470 470, 560 470
+             C 640 470, 710 500, 770 540" 
+          fill="none" stroke="#9AF7BB" stroke-width="52" stroke-linecap="round"/>
+    <!-- Arrow head -->
+    <path d="M 770 540 L 720 520 L 740 580 Z" fill="#9AF7BB"/>
+    <!-- Lower sweep (to mimic split through the R leg) -->
+    <path d="M 300 670
+             C 380 620, 470 600, 540 610"
+          fill="none" stroke="#6EF08F" stroke-width="40" stroke-linecap="round"/>
+  </g>
+
+  <!-- Ready text -->
+  <text x="512" y="760" text-anchor="middle"
+        font-family="Inter, Poppins, 'Segoe UI', Arial, Helvetica, sans-serif"
+        font-size="110" font-weight="700" fill="#FFFFFF" letter-spacing="1">
+    Ready
+  </text>
+</svg>

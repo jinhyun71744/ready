@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+
+/* 테마 확장 */
+@import './theme.css';
+
+/* 기초 스타일 */
+@import './base/_fonts.css';
